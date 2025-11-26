@@ -208,7 +208,7 @@ $THEME->layouts = [
         'file' => 'pageklassplace.php',
         'regions' => array('side-pre', 'main', 'side-post'),
         'defaultregion' => 'side-post', // avoid putting in main, or standard course will fail showing the new block menu
-        'options' => array('langmenu' => true, 'nonavbar' => true),
+        'options' => array('langmenu' => true),
     ],
 
     'format_page_single' => [

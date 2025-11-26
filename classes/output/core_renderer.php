@@ -121,7 +121,7 @@ class core_renderer extends \theme_boost\output\core_renderer {
         }
 
         $header->boostimage = $theme->settings->pagelayout == 5;
-        $header->contextheader = html_writer::link(new moodle_url('/course/view.php', array('id' => $PAGE->course->id)) , $this->context_header());
+        $header->contextheader = html_writer::link(new moodle_url('/course/view.php', ['id' => $PAGE->course->id]) , $this->context_header());
 
         if ($PAGE->pagetype == 'my-index') {
             if (is_dir($CFG->dirroot.'/local/my')) {

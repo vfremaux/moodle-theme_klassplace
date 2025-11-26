@@ -13,20 +13,6 @@
 
 /* page tracker */
 
-/** may be OBSOLETE **/
-.block-pagetracker.is-current-page {
-    background-color: $brandprimary !important;
-    line-height: 22px;
-    color: $brandprimaryalt !important;
-    border-radius: $border-radius;
-    text-decoration: none;
-
-    a {
-        background-color: $brandprimary !important;
-        color: $brandprimaryalt !important;
-    }
-}
-
 .pagetracker-page.is-current-page {
     background-color: $brandprimary !important;
     color: $brandprimaryalt !important;
@@ -51,6 +37,7 @@
 
 .pagetracker-name a.is-current-page {
     color: $brandprimaryalt;
+    color: $brandprimary;
     text-decoration: none;
 }
 
